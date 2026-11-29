@@ -6,3 +6,6 @@ client/.env
 server/.env
 .vercel/
 client/.vercel/
+
+.vercel
+.env*
